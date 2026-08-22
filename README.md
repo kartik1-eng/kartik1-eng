@@ -2,7 +2,7 @@
 
 ### 💻 Java Developer | Full Stack Developer
 
-I'm a Computer Science Engineering graduate passionate about building **clean, responsive and practical software applications**.
+I'm a Computer Science Engineering graduate passionate about building **clean, responsive, and practical software applications**.
 
 🎓 **B.Tech in Computer Science Engineering**
 ☕ Building strong foundations in **Java & Data Structures**
@@ -116,15 +116,33 @@ Becoming a Better Developer 🚀
 
 ## 📊 GitHub Stats
 
-![Kartik's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kartik1-eng\&show_icons=true\&theme=tokyonight)
+<div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=kartik1-eng\&theme=tokyonight)
+![Kartik's GitHub Stats](https://github-readme-stats.vercel.app/api?username=kartik1-eng\&show_icons=true\&theme=tokyonight\&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=kartik1-eng\&theme=tokyonight\&hide_border=true)
+
+</div>
+
+---
+
+## 🏆 GitHub Profile Summary
+
+<div align="center">
+
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kartik1-eng\&theme=tokyonight)
+
+</div>
 
 ---
 
 ## 🐍 Contribution Graph
 
+<div align="center">
+
 ![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg)
+
+</div>
 
 ---
 
@@ -136,6 +154,18 @@ Every project is an opportunity to learn something new and become a better devel
 
 ---
 
+## 🚀 Let's Connect
+
+I'm always interested in **learning, building projects, collaborating, and exploring new opportunities**.
+
 ### ⭐ Thanks for visiting my GitHub profile!
 
 **Keep Learning • Keep Building • Keep Growing 🚀**
+
+---
+
+<div align="center">
+
+### 💻 Code • 🧠 Learn • 🚀 Build
+
+</div>
